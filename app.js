@@ -494,3 +494,251 @@
 
 // var value = 20.32323232; 
 // console.log(typeof +value.toFixed(2));    // .toFixed method matlab point ke bad number ko fixed karna   Prctice 
+
+
+
+
+// Class 14 Code Practice
+
+//loop hota hai repetation of code
+
+// console.log("hello world");
+// console.log("hello world");
+// console.log("hello world");
+
+
+
+// function  create 
+
+
+//  function functionName(){
+//     //block of statement
+//  }
+
+// function greet(){
+//     console.log("checking")
+//     alert("Hello User");
+// }
+
+
+
+// // Function Call
+
+// greet()
+
+
+// function greet(){
+//     alert("Hello User 1");
+//     alert("Hello User 2");
+//     alert("Hello User 3");
+// }
+
+// // greet()
+// alert()
+
+
+
+// Function  addition
+
+// function add(){
+//     var num1 = +prompt("Enter your num1");
+//     var num2 = +prompt("Enter your num2");
+//     var result = num1 + num1;
+//     console.log("result",result);
+
+// }
+// add()
+
+
+
+// function greet(userName){
+//     console.log(userName)
+//     var userName = prompt("Enter your name!");
+//     console.log("Hello ", userName);
+
+// }
+
+
+// greet("sherdad")
+
+
+
+
+// Parameter () is ke andar value hoti hai
+
+// function greet(Parameter){
+//     //block of statement
+// }
+
+// Argument call ke time p hota hai 
+
+// greet(argument)
+
+
+// function greet(user = ""){
+//   alert("HELLO " + user)
+// }
+
+// greet() //arg
+
+
+// function greet(user = ""){
+//     alert("Hello " + user)
+// }
+
+// greet();
+
+//  function sum(num1 = 0 , num2 = 0){
+//   console.log("num1" , num1)
+//   console.log("num2" , num2)
+//   var res = num1 + num2
+//   console.log("addition" , res)
+
+// }
+
+// sum(10 , 20)
+
+// sum(2000 , 3000)
+
+
+
+// function greet(num1 =0 ,num2 =0){
+//     console.log("num1", num1)
+//     console.log("num2", num2)
+//     var res = num1 + num2
+//     console.log("addition", res)
+
+
+// }
+
+// greet(2, 5)
+// greet(20, 10)
+
+
+// function foo(num1,num2){
+//     console.log("num1",num1)
+//     console.log("num2",num2)
+// }
+
+// foo(10, 30, 40, 70)
+
+
+// function greet(){
+//     alert("hello world");
+
+// }
+
+// greet()
+
+
+// function addition
+
+// function addition() {
+//   var num1 = +prompt("Enter num1");
+//   var num2 = +prompt("Enter num2");
+//   var res = num1 + num2;
+//   alert(res);
+// }
+
+// addition()
+
+
+// function minus
+
+// function minus(){
+
+//     var num1 =+prompt("Enter your num1");
+//     var num2 =+prompt("Enter your num2");
+//     var res = num1 - num2
+// alert(res);
+
+// }
+// minus()
+
+
+// function multiply
+
+
+// function multiply(){
+
+//     var num1 =+prompt("Enter your num1");
+//     var num2 =+prompt("Enter your num2");
+//     var res = num1 * num2
+// alert(res);
+
+// }
+// multiply()
+
+
+
+// function divide
+
+// function divide(){
+
+//     var num1 =+prompt("Enter your num1");
+//     var num2 =+prompt("Enter your num2");
+//     var res = num1 / num2
+// alert(res);
+
+// }
+// divide()
+
+
+
+
+
+
+// function calc(sign) {
+//   console.log("calc", sign);
+//   var num1 = +prompt("Enter num1");
+//   var num2 = +prompt("Enter num2");
+
+//   if (sign === "+") {
+//     var res = num1 + num2;
+//     console.log("addition", res);
+//   } else if (sign === "-") {
+//     var res = num1 - num2;
+//     console.log("minus", res);
+//   } else if (sign === "*") {
+//     var res = num1 * num2;
+//     console.log("multi", res);
+//   } else if (sign === "/") {
+//     var res = num1 / num2;
+//     console.log("div", res);
+//   } else {
+//     console.log("invalid sign");
+//   }
+// }
+// calc("+");
+// calc("-");
+// calc("*");
+// calc("/");
+
+
+
+
+// function foo() {
+//   return "Jaffar"
+  
+//   var res = 10 + 20;
+//   alert("HELLO WORLD")
+
+// }
+
+
+// var a  = foo()
+
+// console.log(a )
+
+
+
+// function foo(){
+
+    
+//     return "jawed"
+//     alert("hello")
+  
+// }
+
+// var a = foo()
+// console.log(a)
