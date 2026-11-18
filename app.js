@@ -498,7 +498,12 @@
 
 
 
+
 // Class 14 Code Practice
+
+
+
+
 
 //loop hota hai repetation of code
 
@@ -742,3 +747,72 @@
 
 // var a = foo()
 // console.log(a)
+
+
+
+// Class 5  Practice
+
+// function greet(userName = "") {
+//   var userName = "sufiyan";
+
+//   alert("HELLO " + userName);
+// }
+
+// // call / invoke
+
+// greet("Jaffar");
+
+// console.log(userName)
+
+
+
+
+// function add() {
+//   var num1 = 100;
+//   var num2 = 200;
+//   var res = num1 + num2;
+//  return
+// }
+
+// var result = add();
+
+
+
+// function getFullName(firstName = "",lastName = ""){
+
+//     var fullName = firstName + "" + lastName;
+//     return fullName;
+// }
+// var fullName =getFullName("jawed","khan")
+// console.log(fullName)
+
+
+
+// function getValue(){
+//     var inputElement = document.getElementById("userName");
+//     console.log("getValue",inputElement.value)
+//     alert(inputElement.value)
+// }
+
+// function setValue(){
+//     var inputElement = document.getElementById("userName");
+//     console.log( inputElement.value)
+//     inputElement.value ="jawed"
+// }
+
+
+
+// function setInputValue(value) {
+//     var input = document.getElementById("input");
+//     console.log("setInputValue", input);
+
+//     input.value += value;
+// }
+
+// function calcAns() {
+//     var input = document.getElementById("input");
+//     var ans = eval(input.value);
+
+//     console.log("ans", ans);
+//     // input.value = ans;
+}
