@@ -750,7 +750,7 @@
 
 
 
-// Class 5  Practice
+// Class 15  Practice
 
 // function greet(userName = "") {
 //   var userName = "sufiyan";
@@ -815,4 +815,156 @@
 
 //     console.log("ans", ans);
 //     // input.value = ans;
-}
+
+
+
+
+// Class 16 Practice 
+
+
+//1) Function topic
+
+// function greet(){
+//     console.log("Hello World");
+// }
+// greet();
+
+
+
+// 2) Argument topic
+
+// function greet(name){
+//     console.log("Welcome " + name)
+
+// }
+
+// greet("Jawed")
+
+
+
+// 3) Parameter topic
+
+// function greet(name){
+//     console.log("Welcome "+ name);
+// }
+// greet("Anus");
+
+
+
+// 4) Return topic
+
+
+// function add(num1,num2){
+//     return num1 - num2;
+
+// }
+// var result = add(10,10)
+// console.log(result);
+
+
+
+//5. Events in JavaScript Topic
+
+// onclick event 
+
+// function show(){
+//     alert("Button Clicked!");
+// }
+
+
+// 6)  Onmouseover event 
+
+
+// function hover(){
+//     console.log("mouse is over!");
+// }
+
+
+
+// 7) onmouseleave
+
+// function leave(){
+//     alert("mouse is left!")
+// }
+
+
+// 8)   html element ko javascript me get karte hai 
+
+
+// var a = document.getElementById("heading");
+
+// a.innerHTML = "WELCOME JAWED";
+// a.style.color = "red";
+// a.style.backgroundColor = "black";
+// a.style.fontSize = " 20px"
+
+
+
+
+// 9)  this keyword
+
+
+// function change(b){
+// b.innerHTML = "hello";    
+// }
+
+
+
+// Class  17 Practice
+
+
+
+// 10)  input ki value kese get karte hai javascript me
+
+
+// function show(){
+//     var name = document.getElementById("userName").value
+//     console.log(name);
+// }
+
+
+
+// 11)  achor p event lagana
+
+
+// function show(){
+//     alert("hello !");
+// }
+
+
+// 12)  show password hide password
+
+
+// function showPassword() {
+
+//     var pass = document.getElementById("password");
+//     var btn = document.getElementById("btn");
+
+//     if (pass.type === "password") {
+//         pass.type = "text";
+//         btn.innerHTML = "Hide Password";
+//     }
+//     else {
+//         pass.type = "password";
+//         btn.innerHTML = "Show Password";
+//     }
+// }
+
+
+// // Practice
+
+// function showPassword(){
+// var password = document.getElementById("password");
+// var btn = document.getElementById("btn");
+
+// if(password.type === "password"){
+//     password.type = "text";
+//     btn.innerHTML = "hide password";
+
+// }else{
+//     password.type = "password";
+//     btn.innerHTML = "show password";
+
+// }
+
+// }
